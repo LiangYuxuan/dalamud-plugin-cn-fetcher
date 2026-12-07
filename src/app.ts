@@ -6,7 +6,9 @@ import {
     storeManifestFiles,
 } from './delay.ts';
 import {
-    fetchManifest, processManifest, getRepoString,
+    fetchManifest,
+    processManifest,
+    getRepoString,
 } from './repos.ts';
 import {
     updateManifestToProxy,

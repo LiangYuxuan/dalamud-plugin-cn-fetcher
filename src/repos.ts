@@ -110,13 +110,19 @@ export const fetchManifest = async (
     switch (value.type) {
         case 'github-global': {
             const {
-                owner, repo, branch, path,
+                owner,
+                repo,
+                branch,
+                path,
             } = value;
             return (await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}`)).json() as Promise<Manifest[]>;
         }
         case 'github-cn': {
             const {
-                owner, repo, branch, path,
+                owner,
+                repo,
+                branch,
+                path,
             } = value;
             return (await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}`)).json() as Promise<Manifest[]>;
         }
