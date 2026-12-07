@@ -51,8 +51,11 @@ const urlToProxy = (url: string) => {
 // eslint-disable-next-line import-x/prefer-default-export
 export const updateManifestToProxy = (data: Manifest[]) => data.map((plugin) => {
     let {
-        DownloadLinkInstall, DownloadLinkUpdate,
-        DownloadLinkTesting, IconUrl, ImageUrls,
+        DownloadLinkInstall,
+        DownloadLinkUpdate,
+        DownloadLinkTesting,
+        IconUrl,
+        ImageUrls,
     } = plugin;
 
     if (typeof DownloadLinkInstall === 'string') {
