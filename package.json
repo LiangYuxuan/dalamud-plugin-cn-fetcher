@@ -16,10 +16,10 @@
     "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@rhyster/eslint-config": "^2.1.3",
+    "@rhyster/eslint-config": "^2.1.4",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
