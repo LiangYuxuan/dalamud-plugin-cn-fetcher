@@ -19,7 +19,7 @@
     "@rhyster/eslint-config": "^2.1.4",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "packageManager": "pnpm@12.30.1"
 }
