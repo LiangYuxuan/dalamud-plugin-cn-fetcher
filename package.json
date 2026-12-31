@@ -13,7 +13,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "tsx": "^4.23.16"
+    "tsx": "^4.23.18"
   },
   "devDependencies": {
     "@rhyster/eslint-config": "^2.1.5",
